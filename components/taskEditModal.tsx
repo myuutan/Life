@@ -194,11 +194,11 @@ export default function TaskEditModal({ isOpen, onClose, task, onSave, onDelete 
               disabled={!name.trim()}
               className={`px-8 py-3 rounded-2xl transition-all duration-200 font-bold ${
                 name.trim()
-                  ? 'cyan-gradient text-white shadow-lg hover:shadow-xl hover:scale-105 border-2 border-cyan-300'
+                  ? 'cyan-gradient text-gray-500 shadow-lg hover:shadow-xl hover:scale-105 border-2 border-cyan-300'
                   : 'bg-gray-300 text-gray-500 cursor-not-allowed border-2 border-gray-400'
               }`}
             >
-              保存
+              
             </button>
           </div>
         </div>
