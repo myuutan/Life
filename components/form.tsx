@@ -29,15 +29,16 @@ export default function Form({ setLat, setLon}: FormProps) {
   };
 
   return (
-    <div>
+    <div className="flex flex-col items-center w-full">
       <input
-        className="mb-10 w-full rounded-xl border-2 bg-amber-50 text-gray-900 placeholder:ps-2 placeholder:text-gray-900 text-base sm:text-2xl md:text-amber-950"
+        className="mb-10 w-full max-w-md rounded-xl border-2 border-blue-300 text-gray-900 placeholder:text-center placeholder:text-gray-900 text-base sm:text-xl px-4 py-2"
+        style={{ backgroundColor: '#d2b48c' }}
         type="text"
         placeholder="都市名を入力してください"
         onChange={e => setFormValue(e.target.value)}
         onKeyDown={handleKeyDown}
       />
- 
+
       {isMutating && <p className="text-center text-sm">roading....</p>}
       {error && <p className="text-red-500 text-center">{error.message}</p>}
     </div>

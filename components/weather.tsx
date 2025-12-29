@@ -22,7 +22,7 @@ export default function Weather(){
 
 async function fetchForecast (latitude:number, longitude:number){
   try {
-          const res = await fetch(`https://api.openweathermap.org/data/2.5/forecast?lat=${latitude}&lon=${longitude}&units=metric&lang=ja&appid=${process.env.NEXT_PUBLIC_API_KEY}`);
+          const res = await fetch(`https://api.openweathermap.org/data/2.5/forecast?lat=${latitude}&lon=${longitude}&units=metric&lang=en&appid=${process.env.NEXT_PUBLIC_API_KEY}`);
             if (!res.ok) throw new Error(`HTTP エラー: ${res.status}`);
     const data = await res.json() as ForecastType;
  
@@ -57,7 +57,7 @@ async function fetchForecast (latitude:number, longitude:number){
 
     async function fetchWeather (latitude:number, longitude:number){
         try {
-            const res = await fetch(`https://api.openweathermap.org/data/2.5/weather?lat=${latitude}&lon=${longitude}&units=metric&lang=ja&appid=${process.env.NEXT_PUBLIC_API_KEY}`);
+            const res = await fetch(`https://api.openweathermap.org/data/2.5/weather?lat=${latitude}&lon=${longitude}&units=metric&lang=en&appid=${process.env.NEXT_PUBLIC_API_KEY}`);
             if (!res.ok) throw new Error(`HTTP エラー: ${res.status}`);
             const json = await res.json();
             //setData(json);
