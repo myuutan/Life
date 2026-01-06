@@ -11,6 +11,7 @@ interface TaskProps {
     limit_dt?: string;
     completed?: boolean;
     priority?: 'high' | 'medium' | 'low';
+    is_active?: boolean;
   }
 }
 
@@ -43,7 +44,7 @@ export default function Task({ task }: TaskProps) {
     }
   };
 
-  const handleSaveTask = async (updatedTask: any) => {
+  const handleSaveTask = async (updatedTask: TaskProps['task']) => {
     try {
       const response = await fetch(`http://localhost:8000/api/task/${updatedTask.id}`, {
         method: 'PATCH',
@@ -69,7 +70,7 @@ export default function Task({ task }: TaskProps) {
       console.log('タスクが正常に更新されました:', result);
       
       // ローカル状態を更新
-      setIsCompleted(updatedTask.completed);
+      setIsCompleted(updatedTask.completed ?? false);
       
       // タスクリストを再取得して最新の状態を反映
       mutate();

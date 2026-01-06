@@ -1,6 +1,5 @@
 'use client';
 
-import { useState, useEffect } from "react";
 import  useTasks from "@/hooks/useTasks";
 import Task from "@/components/task";
 

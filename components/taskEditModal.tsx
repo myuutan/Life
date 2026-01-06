@@ -12,7 +12,7 @@ interface TaskEditModalProps {
     completed?: boolean;
     priority?: 'high' | 'medium' | 'low';
   } | null;
-  onSave: (updatedTask: any) => void;
+  onSave: (updatedTask: TaskEditModalProps['task']) => void;
   onDelete?: (taskId: string | number) => void;
 }
 

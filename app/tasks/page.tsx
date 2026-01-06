@@ -1,4 +1,3 @@
-import Image from "next/image";
 import TaskList from "@/components/taskList";
 import InputTask from "@/components/inputTask";
 import Link from "next/link";
